@@ -1,6 +1,6 @@
 // Generated at build time. Do not edit. Version = hash of index.html.
 const PREFIX = 'lhao-';
-const CACHE = PREFIX + 'c284eabc8f';
+const CACHE = PREFIX + 'b6b33d9824';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
@@ -30,6 +30,7 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.endsWith('.mp4')) return;   // promo videos: network only (Safari needs Range requests; the SW would break them)
 
   if (isPage(req, url)) {
     event.respondWith((async () => {
