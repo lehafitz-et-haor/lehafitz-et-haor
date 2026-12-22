@@ -1,6 +1,6 @@
 // Generated at build time. Do not edit. Version = hash of index.html.
 const PREFIX = 'lhao-';
-const CACHE = PREFIX + 'c91efc898f';
+const CACHE = PREFIX + '898c10c57f';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
